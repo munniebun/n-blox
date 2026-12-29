@@ -1,0 +1,10 @@
+/build/
+bin/
+obj/
+__pycache__/
+
+/N-Blox.exe
+/N-Blox-linux-x64.tar.gz
+/n-blox/
+
+/previous/
